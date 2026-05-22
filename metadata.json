@@ -1,0 +1,6 @@
+{
+  "name": "PAMECAS Sénégal",
+  "description": "Portail officiel de la mutuelle d'épargne et de crédit PAMECAS au Sénégal. Découvrez nos solutions de financement, produits d'épargne, agences et outils d'accompagnement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
